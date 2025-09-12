@@ -37,6 +37,7 @@ namespace AutoMapperIntro.Controllers
             //    };
             //    employeeDTOs.Add(emp); 
             //}
+            Console.WriteLine("Automatter");
             return Ok(employeeDTOs);
         }
 
